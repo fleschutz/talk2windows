@@ -1,6 +1,6 @@
 Talk to Windows® 
 ================
-This repository lets you control the Windows desktop by intuitive voice commands. The combination of keyboard, mouse, and also voice input is a real productivity booster! 
+This repository lets you control the Windows desktop by intuitive voice commands. The combination of keyboard, mouse, and voice input is a real productivity booster! 
 
 Required is *Windows* 10 or 11, a headset, and the free *Serenade* voice recognition application.
 
@@ -131,4 +131,4 @@ Say good-bye to your computer - just replace &lt;farewell&gt; with: `bye`, `bye-
 
 📜 License & Copyright
 -----------------------
-This open source project is licensed under the CC0 license. All trademarks are the property of their respective owners.
+This open source project is licensed under the MIT license. All trademarks are the property of their respective owners.
