@@ -131,6 +131,6 @@ Say good-bye to your computer - just replace &lt;farewell&gt; with: `bye`, `bye-
 * Open an [Issue](https://github.com/fleschutz/talk2windows/issues) if you encounter bugs or have feature ideas.
 * Create a [Pull Request](https://github.com/fleschutz/talk2windows/pulls) if you'd like to improve something.
 
-📜 License & Copyright
------------------------
-This open source project is licensed under the MIT license. All trademarks are the property of their respective owners.
+📜 License
+-----------
+*talk2windows* is Free and Open Source under the permissive [MIT License](https://github.com/fleschutz/talk2windows/blob/main/LICENSE). All trademarks are the property of their respective owners.
